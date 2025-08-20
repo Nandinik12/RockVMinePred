@@ -1,0 +1,2 @@
+Creating a model to predict whether the submarine encounters a rock or a mine 
+Sonar data -> date pre processign -> train test split -> logistic regression model (because it works well with binary data) 
